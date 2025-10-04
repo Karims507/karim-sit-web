@@ -1,0 +1,764 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+
+}
+html{
+    scroll-behavior: smooth;
+}
+section{
+    width: 100%;
+    height: 100vh;
+
+}
+section nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+ 
+    background: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+}
+section nav .logo img{
+   width: 100px;
+   cursor: pointer;
+   margin: 5px 0;
+
+}
+
+section nav ul li{
+    display: inline-block;
+    margin: 0 15px;
+
+}
+section nav ul li a{
+    text-decoration: none;
+    color: black;
+    font-size: 17px;
+    transition: 0.1s;
+
+}
+section nav ul li a::after{
+    content: '';
+    width: 0;
+    height: 2px;
+    background:#d81616;
+    display: block;
+    transition: 0.2s linear;
+}
+section nav ul li a:hover::after{
+    width: 100%;
+
+}
+section nav ul li a:hover{
+    color: #d81616;
+}
+section nav .icon i{
+    font-size: 20px;
+    color: #000;
+    margin: 0 5px;
+    cursor: pointer;
+    transition: 0.3s;
+
+}
+section nav .icon i:hover{
+    color: #d81616;
+}
+section .main{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: relative;
+    top: 70px;
+
+}
+
+section .main .montext h1{
+    font-size: 60px;
+    position:relative;
+    top: -90px;
+    left: 20px;
+}
+section .main .montext h1 span{
+    margin-left: 15px;
+    color: #d81616;
+    font-family: mv boli;
+    line-height: 22px;
+    font-size: 70px;
+}
+section .main .monimage img{
+    width: 650px;
+    position: relative;
+
+}
+section p{
+    width: 650px;
+    text-align: justify;
+    position: relative;
+    left: 10px;
+    bottom: 170px;
+    line-height: 25px;
+    top: -250px;
+}
+section .main_btn{
+    background: #d81616;
+    position: relative;
+    left: 180px;
+    bottom: 150px;
+    width: 180px;
+    cursor: pointer;
+    padding: 12px 22px;
+    border-radius: 50px;
+}
+section .main_btn a{
+    color: #fff;
+    text-decoration: none;
+}
+section .main_btn  i{
+    color: #fff;
+    transition: 0.3s;
+
+}
+section .main_btn:hover  i{
+    transform:translateX(7px);
+
+}
+/* About*/
+.about{
+    width: 100%;
+    height: 100vh;
+    padding: 90px;
+
+}
+.about .apropos{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.about .apropos .image img {
+    width: 600px;
+    position: relative;
+    top: 120px;
+    left: -10px;
+}
+.about .apropos  .about_text h1 span {
+    color: #d81616;
+    margin-right: 10px;
+    font-family: mv boli;
+
+}
+.about .apropos  .about_text h1 {
+    font-size: 50px;
+    position: relative;
+    bottom: 10px;
+    top: -20px;
+}
+.about .apropos  .about_text h3{
+    font-size: 30px;
+    top: 30px;
+}
+.about .apropos  .about_text p{
+    width: 650px;
+    text-align: justify;
+    margin-right: 30px;
+    line-height: 22px;
+
+}
+.about .about_btn{
+    background: #d81616;
+    padding: 12px 25px;
+    text-decoration: none;
+    position: relative;
+    left: 75%;
+    bottom: 20px;
+    color: #fff;
+    border-radius: 50px;
+}
+.formation{
+    width: 100%;
+    padding: 70px 0;
+
+}
+.formation h1{
+    font-size: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom:30px ;
+}
+.formation h1 span{
+    color:#d81616;
+    margin-left: 15px;
+    font-family: mv boli;
+
+}
+.formation h1 span::after{
+    content: '';
+    width: 100%;
+    height: 2px;
+    background: #d81616;
+    display: block;
+    position:relative;
+    bottom: 15px;
+
+}
+.formation .forma-box {
+    width: 95%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-gap: 15px;
+}
+.formation .forma-box .forma-card{
+    width: 280px;
+    height: 560px;
+    padding-top: 8px;
+    margin-bottom: 15px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2) ;
+
+}
+.formation .forma-box .forma-card .forma-image{
+    width: 280px;
+    height: 245px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+.formation .forma-box .forma-card .forma-image img{
+
+    width: 100%;
+    height: 100%;
+    object-fit:cover ;
+    object-position: center;
+    transition: 0.3s;
+}
+.formation .forma-box .forma-card .forma-image:hover img{
+    transform: scale(1.1);
+
+}
+.formation .forma-box .forma-card .small-card{
+    width: 45px;
+    height: 45px;
+    float: right;
+    position: relative;
+    top: -240px;
+    right: -8px;
+    opacity: 1;
+    border-radius: 7px;
+    transition: 0.3s;
+    visibility: hidden;
+}
+.formation .forma-box .forma-card:hover .small-card{
+    position: relative;
+    top: -240px;
+    right: 20px;
+    opacity: 1;
+    visibility: visible;
+}
+.formation .forma-box .forma-card .small-card i{
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 50px;
+    color: #000;
+    cursor: pointer;
+    text-shadow: 0 0 6px #000;
+    transition: 0.2s;
+
+}
+.formation .forma-box .forma-card .small-card i:hover{
+    color: #d81616;
+}
+ .formation .forma-box .forma-card .forma-info h2{
+    width:60% ;
+    text-align: center;
+    margin: 10px auto 10px auto;
+    font-size: 25px;
+    color: #d81616;
+
+ }
+ .formation .forma-box .forma-card .forma-info p{
+       text-align: center;
+       margin-top: 8px;
+       line-height: 20px;
+    }
+    .formation .forma-box .forma-card .forma-info h3{
+        text-align: center;
+        margin-top: 10px;
+        
+    }
+    .formation .forma-box .forma-card .forma-info .forma-icon{
+        color:#e9ec23;
+         text-align: center;
+         margin: 10px 0 10px 0;
+
+    }
+    .formation .forma-box .forma-card .forma-info .forma-btn{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-decoration: none;
+        color: #fff;
+        background: #000;
+        padding: 8px 10px;
+        margin: 0 80px;
+        transform: 0.3s;
+    }
+     .formation .forma-box .forma-card .forma-info .forma-btn{
+         transform: scale(1 1);
+     }
+     .projet{
+              width: 100%;
+              padding: 70px 0;      
+         }
+    .projet h1{
+        font-size: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom:30px ;
+}
+   .projet h1 span {
+      color:#d81616;
+    margin-left: 15px;
+    font-family: mv boli;
+
+   } 
+   .projet h1 span::after{
+    content: '';
+    width: 100%;
+    height: 2px;
+    background: #d81616;
+    display: block;
+    position:relative;
+    bottom: 15px;
+
+   }
+   .projet .projet-image-box{
+    width: 95%;
+    margin: 10px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-gap: 15px;
+   }
+   .projet .projet-image-box .projet-image{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    
+   }
+    .projet .projet-image-box .projet-image img {
+        width: 100%;
+        transition: 0.3s;
+      
+    }
+    .projet .projet-image-box .projet-image:hover img{
+        opacity: 0.4;
+    }
+    .projet .projet-image-box .projet-image h3{
+        position: absolute;
+        font-size: 30px;
+        margin-bottom: 130px;
+        color: #d81616;
+        font-family: polo;
+        z-index: 5;
+        opacity: 1;
+        transition: 0.3s;
+    }
+    .projet .projet-image-box .projet-image:hover h3{
+        opacity: 1;
+    } 
+    .projet .projet-image-box .projet-image p{
+        position: absolute;
+        width: 350px;
+        margin-top: 30px;
+        text-align: center;
+        color: #000;
+        line-height: 22px;
+        opacity: 0;
+        z-index: 5;
+        transition: 0.3s;
+        
+    }
+    .projet .projet-image-box .projet-image:hover p{
+        opacity: 1;
+    }
+    .projet .projet-image-box .projet-image .projet-btn{
+         position: absolute;
+        color: #fff;
+        margin-top: 110px;
+        background: #d81616;
+        padding: 7px 25px ;
+        text-decoration: none;
+        opacity: 1;
+        transform: translateY(35px);
+        z-index: 5;
+        transition: o.3s;
+
+    }
+    .projet .projet-image-box .projet-image:hover .projet-btn{
+        opacity: 1;
+       
+    }
+    .review{
+        width: 100%;
+        padding: 70px 0;  
+    }
+    .review h1{
+           font-size: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom:30px ;
+    }
+    .review h1 span{
+           color:#d81616;
+    margin-left: 15px;
+    font-family: mv boli;
+    }
+    .review h1 span::after{
+          content: '';
+    width: 100%;
+    height: 2px;
+    background: #d81616;
+    display: block;
+    position:relative;
+    bottom: 15px;
+    }
+.review  .review-box{
+    width: 95%;
+    margin: 70px auto;
+    display: flex;
+}
+.review  .review-box .review-card{
+    width: 300px;
+    height: 450px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+    border-radius: 8px;
+    padding: 8px 20px;
+    margin: 0 8px;
+}
+.review  .review-box .review-card .review-profile{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    transition: 0.3s;
+}
+.review  .review-box .review-card:hover .review-profile{
+    transform: translateY(-60px);
+
+} 
+.review  .review-box .review-card .review-profile img{
+    width: 180px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 55%;
+    border: 5px solid #cccccc;
+
+}
+.review  .review-box .review-card  .review-text{
+    text-align: center;
+}
+.review  .review-box .review-card  .review-text .name{
+color: black;
+transition: 0.3s;
+}
+.review  .review-box .review-card:hover  .review-text {
+    transform: translateY(-50px);
+}
+.review  .review-box .review-card  .review-text .review-icon{
+    color: #e9ec23;
+    transition: 0.3s;
+
+}
+
+.review  .review-box .review-card .review-text .review-social i {
+    margin: 5px 1px;
+    font-size: 15px;
+    opacity: 1;
+    cursor: pointer;
+    transition: 0.3s;
+
+}
+.review  .review-box .review-card:hover  .review-text.review-social i{
+    opacity: 1;
+    transform: translateY(-8px);
+}
+.review  .review-box .review-card .review-text p{
+    text-align: center;
+    line-height: 22px;
+    transition: 0.3s;
+}
+.review  .review-box .review-card:hover .review-text p{
+    margin-top: 10px;
+}
+.team{
+    width: 100%;
+    height: 90vh;
+    padding: 200px 0;
+}
+
+    .team h1{
+     font-size: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom:30px ;
+    }
+   .team h1 span{
+           color:#d81616;
+    margin-left: 15px;
+    font-family: mv boli;
+    }
+    .team h1 span::after{
+          content: '';
+    width: 100%;
+    height: 2px;
+    background: #d81616;
+    display: block;
+    position:relative;
+    bottom: 15px;
+    }
+.team  .team-box{
+    width: 95%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    top: 13%
+    
+
+}
+
+.team  .team-box  .profile{
+    width:250px ;
+    border-radius: 50%;
+    height: 250px;
+    margin: 0 10px;
+    display: flex;
+    align-items:center ;
+   justify-content: center;
+    position: relative;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.5);
+    transition: 0.4s;
+
+}
+.team  .team-box  .profile:hover{
+    border-radius: 20px;
+    height: 550px;
+}
+
+.team .team-box .profile img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.5);
+    z-index: 2;
+    transition: 0.4s;
+
+}
+.team .team-box .profile:hover img{
+     border-radius: 20px;
+    margin-top: -230px;
+}
+.team .team-box .profile .info{
+    position: absolute;
+    text-align: center;
+    top: 25%;
+    transition: 0.4s;
+}
+.team .team-box .profile:hover .info{
+    top: 60%;
+}
+.team .team-box .profile .info .name{
+    margin-bottom: 15px;
+    color: #070606;
+    font-style:oblique;
+    font-size: 20px;
+
+}
+.team .team-box .profile .info .job{
+    color: #d81616;
+    margin-bottom: 15px;
+}
+.team .team-box .profile .info .job .bio{
+    width: 70%;
+    text-align: center;
+    margin:0 auto 10px auto ;
+}
+.team .team-box .profile .info .team-icon{
+    margin: 10px 5px 5px 0;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.team .team-box .profile .info .team-icon:hover{
+    color: #d81616;
+}
+.contact-form{
+    width: 100%;
+    height: 90vh;
+    padding: 250px 0;
+    align-items: center;
+    justify-content:center ;
+    display: grid;
+    grid-template-rows: 1fr auto 1fr;
+
+}
+
+ .contact-form h1{
+     font-size: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom:30px ;
+    }
+   .contact-form h1 span{
+           color:#d81616;
+    margin-left: 15px;
+    font-family: mv boli;
+    }
+    .contact-form h1 span::after{
+    content: '';
+    width: 100%;
+    height: 2px;
+    background: #d81616;
+    display: block;
+    position:relative;
+    bottom: 15px;
+    }
+    .container{
+    max-width: 700px;
+    margin-top: 0 auto;
+}
+    .contact-form .main{
+        position: relative;
+        display: flex;
+        margin: 30px 0;
+    }
+    .content{
+        flex-basis: 50%;
+        padding: 3em 3em;
+        background: #cccccc;
+        box-shadow:2px 9px 49px -17px rgba(0,0,0,0.2);
+        border-top-left-radius: 8px;
+        border-bottom-left-radius: 8px;
+    }
+   .content h2 {
+    font-size: 40px;
+    font-family:polo;
+    color: #d81616;
+    font-weight: 700;
+   }
+   .form-img {
+    flex-basis:50% ;
+    background: #cccccc;
+    background-size: cover;
+    padding: 40px;
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+     align-items: center;
+     display: grid;
+
+   }
+   .form-img img{
+      max-width:100%;
+      height:400px ;
+   }
+   .btn, button, input, textarea{
+    border-radius: 15px;
+   }
+   .btn:hover, button:hover{
+     color: #000;
+     background: #fff;
+     transition: 0.4s ease;
+     border: 2px solid #d81616;
+   }
+   .contact-form form{
+    margin: 30px 0;
+   }
+   .contact-form input, textarea{
+    outline: none;
+    margin-bottom: 15px;
+    font-stretch: 16px;
+    color: #999;
+    padding: 14px 20px;
+    width: 100%;
+    display:inline-block ;
+    box-sizing: border-box;
+    border: none;
+    background:#fcfcfc ;
+    transition: 0.3s ease;
+   }
+   .contact-form input:focus, textarea:focus{
+    background: transparent;
+    border: 2px solid #d81616 ;
+   }
+   .contact-form button{
+    font-size: 18px;
+    color: #fff;
+    width: 100%;
+    background: #d81616;
+    padding: 14px 15px;
+    transition: 0.3s ease;
+   }
+   footer{
+    width: 100%;
+    padding :400px 0;
+    font-style: oblique;
+   }
+   footer .footer-main{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    background: #999;
+   }
+    footer .footer-main .footer-tag{
+        text-align: center;
+    }
+     footer .footer-main .footer-tag h2{
+        color: #fff;
+        margin-bottom: 25px;
+        font-size: 30px;
+     }
+       footer .footer-main .footer-tag p{
+        margin: 10px;
+        color: #fff;
+       }
+        footer .footer-main .footer-tag i{
+           margin: 0 5px;
+           cursor: pointer;
+           color: #fff;
+         }
+           footer .footer-main .footer-tag i:hover{
+           color: #d81616;
+              color: #fff;
+           }
+           footer .end{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 15px;
+            background: #999;
+                color: #fff;
+           }
+           footer .end span{
+            color: #d81616;
+            margin-left: 15px;
+           }
+           @media (max-width: 600px) {
+         body {
+          background-color: lightblue;
+          }
+          }
